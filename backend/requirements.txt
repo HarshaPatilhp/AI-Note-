@@ -1,0 +1,11 @@
+fastapi[all]
+uvicorn
+google-generativeai
+PyPDF2
+motor
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+python-dotenv
+pydantic[email]
+cors

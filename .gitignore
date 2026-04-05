@@ -1,0 +1,18 @@
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.DS_Store
+frontend/vite.config.js.timestamp-*
+
+# Python / Backend
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+backend/.env
+backend/*.pyc
+
+# IDE / Build
+.vscode/
+.idea/
+.env
+*.log
